@@ -27,6 +27,36 @@
     <link rel="preconnect" href="https://avatars.githubusercontent.com" />
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
+    <style>
+      #ising {background:radial-gradient(ellipse at 76% 44%,#202e1c,transparent 48%),#0c100f;border-bottom:1px solid var(--line)}
+      .ising-inner {padding-block:clamp(3rem,5vw,6rem)}
+      .ising-label,.ising-papers a {display:flex;align-items:center;gap:1rem}
+      .ising-label,#ising figcaption,.ising-papers small {font: .75rem var(--mono);letter-spacing:.1em;text-transform:uppercase}
+      .ising-label {justify-content:space-between;color:var(--paper-muted);border-bottom:1px solid var(--line);padding-bottom:1.4rem}
+      .ising-label span:first-child,.ising-papers small,#ising h2 span,.ising-papers a:hover {color:var(--acid)}
+      .ising-label span:first-child:before {content:'✦';margin-right:.7rem}
+      .ising-grid,.ising-papers {display:grid;grid-template-columns:1fr 1fr;gap:5vw}
+      .ising-grid {align-items:center;padding:3rem 0}
+      #ising h2 {font-size:clamp(3rem,6.1vw,6rem);line-height:1.01;letter-spacing:-.06em;margin:0}
+      .ising-sub {font:italic clamp(1.6rem,2.65vw,3rem) Georgia,serif;color:var(--acid);margin:1rem 0 1.6rem}
+      .ising-copy {max-width:53ch;font-size:clamp(1rem,1.2vw,1.2rem);line-height:1.7;color:var(--paper-muted)}
+      #ising .button {margin-top:.7rem;gap:1rem}
+      #ising figure {margin:0;text-align:center}
+      #ising svg {display:block;width:100%;max-width:610px;margin:auto}
+      #ising figure p {max-width:44ch;margin:1rem auto 0;line-height:1.6}
+      #ising figcaption {color:var(--paper-muted);margin-top:.6rem}
+      .ising-papers a {border-block:1px solid var(--line);padding:1.5rem 0;text-decoration:none;font-size:clamp(1rem,1.6vw,1.6rem)}
+      .ising-papers small:last-child {margin-left:auto;white-space:nowrap}
+      .ising-note {color:var(--paper-muted);font-size:.85rem;margin:1rem 0 0}
+      @media(max-width:850px){
+        .ising-grid,.ising-papers {grid-template-columns:100%;gap:0}
+        .ising-grid {gap:2rem;padding:2rem 0}
+        #ising svg {max-width:420px}
+        #ising h2 {font-size:clamp(2.5rem,12vw,5rem)}
+        .ising-label {font-size:.62rem;letter-spacing:.03em;flex-wrap:wrap}
+        .ising-papers a+a {border-top:none}
+      }
+    </style>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -61,7 +91,7 @@
             mathematical physics under the supervision of Nicolai Reshetikhin.
           </p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#publications">View publications <span aria-hidden="true">↓</span></a>
+            <a class="button button-primary" href="#ising">Ising research <span aria-hidden="true">↓</span></a>
             <a class="button button-ghost" href="mailto:Liujiuhe21@mails.tsinghua.edu.cn">
               Email me <span aria-hidden="true">↗</span>
             </a>
@@ -69,7 +99,7 @@
         </div>
 
         <div class="hero-visual reveal" aria-label="Portrait of Jiuhe Liu">
-          <div class="visual-meta top"><span>RESEARCH / NOTES</span><span>2026</span></div>
+          <div class="visual-meta top"><span>MATHEMATICAL PHYSICS</span><span>2026</span></div>
           <div class="formula" aria-hidden="true">
             <span>V<sub>n</sub></span>
             <span>∫</span>
@@ -84,7 +114,7 @@
               height="160"
             />
           </div>
-          <div class="visual-meta bottom"><span>STRUCTURE / INVARIANCE</span><span>CN</span></div>
+          <div class="visual-meta bottom"><span>SPECTRUM / SCATTERING</span><span>CN</span></div>
         </div>
         <div class="scroll-note" aria-hidden="true"><span></span> SCROLL TO EXPLORE</div>
       </section>
@@ -95,6 +125,30 @@
           <span>GAUGE THEORY</span><i>✦</i><span>KNOT INVARIANTS</span><i>✦</i>
           <span>MATHEMATICAL PHYSICS</span><i>✦</i><span>QUANTUM ALGEBRA</span><i>✦</i>
           <span>GAUGE THEORY</span><i>✦</i><span>KNOT INVARIANTS</span><i>✦</i>
+        </div>
+      </section>
+
+      <section id="ising" aria-labelledby="ising-title">
+        <div class="section ising-inner">
+          <div class="ising-label"><span>Featured research</span><span>Working papers · Dec 2026</span></div>
+          <div class="ising-grid">
+            <div>
+              <h2 id="ising-title">The magnetic<br>Ising model<span>.</span></h2>
+              <p class="ising-sub">Mass spectrum &amp; scattering</p>
+              <p class="ising-copy">How does the geometry of E₈ emerge from a two-dimensional lattice of spins? My starting point is the lightest particle in the magnetic scaling limit.</p>
+              <p class="ising-copy">The first manuscript gives an argument that the lowest mass <i>m</i>₁ is isolated. It connects a count of low-energy states on a cylinder to the mass spectrum on the plane.</p>
+              <a class="button button-primary" href="https://github.com/69hhhh/ising_spec">Explore the research archive <span aria-hidden="true">↗</span></a>
+            </div>
+            <figure><svg viewBox="-240 -240 480 480" aria-hidden="true"><defs><g id="roots-sector"><path d="M46.41,0.00L23.21,109.17M46.41,0.00L23.21,71.42M46.41,0.00L23.21,-71.42M46.41,0.00L23.21,-109.17M46.41,0.00L65.60,90.30M46.41,0.00L-19.19,90.30M46.41,0.00L60.75,44.14M46.41,0.00L60.75,-44.14M46.41,0.00L65.60,-90.30M46.41,0.00L-19.19,-90.30M46.41,0.00L-7.85,74.68M46.41,0.00L-50.25,-55.81M46.41,0.00L129.35,74.68M46.41,0.00L91.81,-9.65M46.41,0.00L134.21,28.53M46.41,0.00L96.66,-55.81M46.41,0.00L91.81,-101.96M46.41,0.00L54.26,74.68M46.41,0.00L-7.85,-74.68M46.41,0.00L134.21,-28.53M46.41,0.00L129.35,-74.68M46.41,0.00L-50.25,55.81M46.41,0.00L91.81,101.96M46.41,0.00L96.66,55.81M46.41,0.00L91.81,9.65M46.41,0.00L54.26,-74.68M75.09,-0.00L79.95,46.16M75.09,-0.00L37.55,-84.33M75.09,-0.00L79.95,-46.16M75.09,-0.00L37.55,84.33M75.09,-0.00L171.75,-55.81M75.09,-0.00L129.35,74.68M75.09,-0.00L106.15,34.49M75.09,-0.00L148.55,-15.61M75.09,-0.00L125.34,-55.81M75.09,-0.00L82.94,74.68M75.09,-0.00L171.75,55.81M75.09,-0.00L148.55,15.61M75.09,-0.00L129.35,-74.68M75.09,-0.00L125.34,55.81M75.09,-0.00L106.15,-34.49M75.09,-0.00L82.94,-74.68M91.81,9.65L179.60,-18.88M91.81,9.65L142.05,-46.16M91.81,9.65L137.20,0.00M91.81,9.65L129.35,74.68M91.81,9.65L134.21,28.53M91.81,9.65L91.81,-101.96M91.81,9.65L68.60,118.82M91.81,9.65L171.75,55.81M91.81,9.65L129.35,-74.68M91.81,9.65L91.81,101.96M91.81,9.65L111.00,99.94M91.81,9.65L96.66,55.81M91.81,9.65L106.15,-34.49M91.81,9.65L111.00,-80.65M111.00,11.67L179.60,-18.88M111.00,11.67L156.40,-90.30M111.00,11.67L217.15,46.16M111.00,11.67L222.00,0.00M111.00,11.67L142.05,46.16M111.00,11.67L134.21,120.84M111.00,11.67L148.55,-15.61M111.00,11.67L111.00,-99.94M111.00,11.67L87.79,120.84M111.00,11.67L171.75,55.81M111.00,11.67L134.21,-28.53M111.00,11.67L91.81,101.96M111.00,11.67L125.34,55.81M111.00,11.67L111.00,-80.65M137.20,0.00L179.60,18.88M137.20,0.00L179.60,-18.88M137.20,0.00L202.81,90.30M137.20,0.00L156.40,-90.30M137.20,0.00L217.15,46.16M137.20,0.00L142.05,-46.16M137.20,0.00L217.15,-46.16M137.20,0.00L142.05,46.16M137.20,0.00L202.81,-90.30M137.20,0.00L156.40,90.30M137.20,0.00L129.35,74.68M137.20,0.00L129.35,-74.68M148.55,15.61L179.60,-18.88M148.55,15.61L202.81,90.30M148.55,15.61L217.15,46.16M148.55,15.61L222.00,0.00M148.55,15.61L217.15,-46.16M148.55,15.61L156.40,90.30M148.55,15.61L171.75,-55.81M148.55,15.61L171.75,55.81M179.60,18.88L202.81,90.30M179.60,18.88L217.15,46.16M179.60,18.88L222.00,0.00M179.60,18.88L217.15,-46.16M179.60,18.88L202.81,-90.30M179.60,18.88L179.60,130.49" fill="none" stroke="#d3fb96" stroke-opacity=".24" stroke-width=".55"/><circle cx="46.41" cy="0.00" r="2.1" fill="#ff813d"/><circle cx="75.09" cy="-0.00" r="2.1" fill="#ffa55b"/><circle cx="91.81" cy="9.65" r="2.1" fill="#ffc26d"/><circle cx="111.00" cy="11.67" r="2.1" fill="#ffe097"/><circle cx="137.20" cy="0.00" r="2.1" fill="#edffac"/><circle cx="148.55" cy="15.61" r="2.6" fill="#dfff82"/><circle cx="179.60" cy="18.88" r="2.6" fill="#cbff55"/><circle cx="222.00" cy="0.00" r="2.6" fill="#c7ff3d"/></g></defs><use href="#roots-sector" transform="rotate(0)"/><use href="#roots-sector" transform="rotate(12)"/><use href="#roots-sector" transform="rotate(24)"/><use href="#roots-sector" transform="rotate(36)"/><use href="#roots-sector" transform="rotate(48)"/><use href="#roots-sector" transform="rotate(60)"/><use href="#roots-sector" transform="rotate(72)"/><use href="#roots-sector" transform="rotate(84)"/><use href="#roots-sector" transform="rotate(96)"/><use href="#roots-sector" transform="rotate(108)"/><use href="#roots-sector" transform="rotate(120)"/><use href="#roots-sector" transform="rotate(132)"/><use href="#roots-sector" transform="rotate(144)"/><use href="#roots-sector" transform="rotate(156)"/><use href="#roots-sector" transform="rotate(168)"/><use href="#roots-sector" transform="rotate(180)"/><use href="#roots-sector" transform="rotate(192)"/><use href="#roots-sector" transform="rotate(204)"/><use href="#roots-sector" transform="rotate(216)"/><use href="#roots-sector" transform="rotate(228)"/><use href="#roots-sector" transform="rotate(240)"/><use href="#roots-sector" transform="rotate(252)"/><use href="#roots-sector" transform="rotate(264)"/><use href="#roots-sector" transform="rotate(276)"/><use href="#roots-sector" transform="rotate(288)"/><use href="#roots-sector" transform="rotate(300)"/><use href="#roots-sector" transform="rotate(312)"/><use href="#roots-sector" transform="rotate(324)"/><use href="#roots-sector" transform="rotate(336)"/><use href="#roots-sector" transform="rotate(348)"/></svg>
+              <figcaption>240 roots of E₈ · Coxeter plane</figcaption>
+              <p class="ising-note">The eight radii are proportional to the eight particle masses predicted by E₈ theory.</p>
+            </figure>
+          </div>
+          <div class="ising-papers">
+            <a href="https://github.com/69hhhh/ising_spec/blob/main/ising_spec/output/pdf/ising_mass.pdf"><small>01</small>Isolation of the lowest mass <small>PDF ↗</small></a>
+            <a href="https://github.com/69hhhh/ising_spec/blob/main/ising_spec3/output/pdf/scattering.pdf"><small>02</small>Scattering theory <small>PDF ↗</small></a>
+          </div>
+          <p class="ising-note">Drafts in Chinese · The arguments have yet to be independently reviewed.</p>
         </div>
       </section>
 
@@ -138,7 +192,6 @@
               <li><span>03</span> Algebraic structures in mathematical physics</li>
               <li><span>04</span> Mass spectrum and scattering in the magnetic Ising model</li>
             </ul>
-            <a class="text-link" href="https://github.com/69hhhh/ising_spec" target="_blank" rel="noopener noreferrer">Ising model research drafts on GitHub <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </section>
